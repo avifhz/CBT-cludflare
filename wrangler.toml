@@ -5,7 +5,7 @@ pages_build_output_dir = "."
 
 [[d1_databases]]
 binding = "DB"
-database_name = "cbt-db"
+database_name = "cbt-cludflare"
 database_id = "80e3834b-85ca-41d4-851d-5797bf494bec"
 
 # Catatan:
