@@ -1,0 +1,16 @@
+# Konfigurasi Cloudflare Pages + Cloudflare D1 (100% Cloudflare, tanpa Firebase & tanpa Apps Script)
+name = "cbt-enterprise-cloudflare"
+compatibility_date = "2026-01-01"
+pages_build_output_dir = "."
+
+# Catatan:
+# Anda dapat menghubungkan D1 Database langsung lewat Dashboard Cloudflare Pages:
+# Workers & Pages -> pilih project -> Settings -> Functions -> D1 database bindings -> Add binding:
+#   Variable name : DB
+#   D1 database   : pilih database D1 Anda (misal: cbt-db)
+#
+# Atau jika deploy lewat Wrangler CLI, isi database_id di bawah:
+[[d1_databases]]
+binding = "DB"
+database_name = "cbt-db"
+database_id = "00000000-0000-0000-0000-000000000000"
