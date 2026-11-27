@@ -1,0 +1,8 @@
+worker.js
+functions
+functions/**
+schema.sql
+wrangler.toml
+wrangler.toml.example
+README.md
+.assetsignore
