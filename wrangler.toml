@@ -1,11 +1,11 @@
 # Konfigurasi Cloudflare Pages + Cloudflare D1 (100% Cloudflare, tanpa Firebase & tanpa Apps Script)
-name = "cbt-db"
+name = "cbt-cludflare"
 compatibility_date = "2024-11-01"
-pages_build_output_dir = "."
+pages_build_output_dir = "cbt-cludflare"
 
 [[d1_databases]]
 binding = "DB"
-database_name = "cbt-db"
+database_name = "cbt-cludflare"
 database_id = "80e3834b-85ca-41d4-851d-5797bf494bec"
 
 # Catatan:
@@ -17,5 +17,5 @@ database_id = "80e3834b-85ca-41d4-851d-5797bf494bec"
 # Atau jika deploy lewat Wrangler CLI, isi database_id di bawah:
 [[d1_databases]]
 binding = "DB"
-database_name = "cbt-db"
-database_id = "00000000-0000-0000-0000-000000000000"
+database_name = "cbt-cludflare"
+database_id = "80e3834b-85ca-41d4-851d-5797bf494bec"
